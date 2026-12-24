@@ -57,10 +57,6 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 # A list of dpis to select prebuilt apk, in precedence order.
 PRODUCT_AAPT_PREBUILT_DPI := xhdpi hdpi
 
-# HIDL Manifest
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/manifest.xml:$(TARGET_COPY_OUT_VENDOR)/manifest.xml
-
 # Keylayouts
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/gpio_keys.kl:system/usr/keylayout/gpio_keys.kl \
@@ -147,3 +143,8 @@ endif
 
 # Call the proprietary setup
 $(call inherit-product, vendor/samsung/on5ltetmo/on5ltetmo-vendor.mk)
+
+PRODUCT_SHIPPING_API_LEVEL := 23
+
+# Without this libhidl sleeps 1 s in every getService() call
+PRODUCT_ENFORCE_VINTF_MANIFEST_OVERRIDE := true

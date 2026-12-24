@@ -67,3 +67,6 @@ TARGET_LD_SHIM_LIBS += \
 # Legacy BLOB Support
 TARGET_PROCESS_SDK_VERSION_OVERRIDE += \
     /system/vendor/bin/hw/rild=27
+
+# HIDL Manifest
+DEVICE_MANIFEST_FILE := device/samsung/gteslte/manifest.xml
