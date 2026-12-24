@@ -203,4 +203,8 @@
          zoomed wallpaper drops out of the overlays: the home screen and every frame of the shade
          animation were composited on the GPU, which already limits the shade's frame rate. -->
     <item name="config_wallpaperMaxScale" format="float" type="dimen">1</item>
+
+    <!-- Android 12 dims the wallpaper with plane alpha 0.95. The Exynos HWC rejects alpha on layer 0, so
+         the wallpaper would fall back to GPU composition -->
+    <item name="config_wallpaperDimAmount" format="float" type="dimen">0</item>
 </resources>
