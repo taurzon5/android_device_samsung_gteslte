@@ -194,4 +194,7 @@
 
      <!-- disable button backlight setting -->
     <integer name="config_buttonBrightnessSettingDefault">0</integer>
+
+    <!-- The tablet has physical Home, Recents and Back keys -->
+    <bool name="config_showNavigationBar">false</bool>
 </resources>
