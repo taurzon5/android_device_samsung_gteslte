@@ -1,0 +1,21 @@
+# Creates and enables the swap file (swap/swapfile.sh)
+type swapfile, domain;
+type swapfile_exec, exec_type, vendor_file_type, file_type;
+type swapfile_data_file, file_type, data_file_type;
+
+init_daemon_domain(swapfile)
+
+# the script and the tools it runs
+allow swapfile vendor_shell_exec:file rx_file_perms;
+allow swapfile vendor_toolbox_exec:file rx_file_perms;
+
+allow swapfile proc_swaps:file r_file_perms;
+allow swapfile vendor_data_file:dir search;
+allow swapfile swapfile_data_file:dir rw_dir_perms;
+allow swapfile swapfile_data_file:file create_file_perms;
+allow swapfile labeledfs:filesystem getattr;
+allow swapfile self:capability sys_admin;
+
+# Shutdown turns swap off before it unmounts /data: init reads /proc/swaps, and swapoff() opens the file
+allow init proc_swaps:file r_file_perms;
+allow init swapfile_data_file:file { getattr open read write };

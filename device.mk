@@ -112,6 +112,11 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     $(LOCAL_PATH)/configs/wifi/filter_ie:system/etc/wifi/filter_ie
 
+# Swap file on /data
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/swap/swapfile.sh:$(TARGET_COPY_OUT_VENDOR)/bin/swapfile.sh \
+    $(LOCAL_PATH)/swap/init.swapfile.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.swapfile.rc
+
 # Properties
 -include $(LOCAL_PATH)/system_prop.mk
 
