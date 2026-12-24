@@ -5,10 +5,10 @@
 1. Set up LineageOS 18.1 and download everything:
 
    ```bash
-   repo init -u https://github.com/LineageOS/android.git -b lineage-18.1 --git-lfs
+   repo init -u https://github.com/LineageOS/android.git -b lineage-18.1 --git-lfs --depth=1
    mkdir -p .repo/local_manifests
    curl -o .repo/local_manifests/gteslte.xml https://raw.githubusercontent.com/taurzon5/android_device_samsung_gteslte/lineage-18.1/local_manifest.xml
-   repo sync
+   repo sync -c --no-tags
    ```
 2. Put GCC `arm-eabi-4.8` in `prebuilts/gcc/linux-x86/arm/arm-eabi-4.8`.
 3. Add the Samsung files from the system partition of the stock firmware T377WVLS3BTJ1. This needs `patchelf`:
