@@ -197,4 +197,10 @@
 
     <!-- The tablet has physical Home, Recents and Back keys -->
     <bool name="config_showNavigationBar">false</bool>
+
+    <!-- No wallpaper zoom (AOSP scales the wallpaper 1.10x and zooms it out with the notification
+         shade and recents). The hardware composer has 3 windows and cannot scale this layer, so a
+         zoomed wallpaper drops out of the overlays: the home screen and every frame of the shade
+         animation were composited on the GPU, which already limits the shade's frame rate. -->
+    <item name="config_wallpaperMaxScale" format="float" type="dimen">1</item>
 </resources>
