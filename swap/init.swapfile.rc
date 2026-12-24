@@ -1,0 +1,22 @@
+on post-fs-data
+    mkdir /data/vendor/swap 0700 root root
+
+on property:sys.boot_completed=1
+    start swapfile
+
+service swapfile /vendor/bin/swapfile.sh
+    class late_start
+    user root
+    group root
+    disabled
+    oneshot
+
+# Replaced by zram and the swap file. On this tablet sswap left its backing store at size 0, so every
+# swap write failed
+service sswap /vendor/bin/sswap -s -f 1024
+    override
+    class core
+    user root
+    group root
+    disabled
+    oneshot
