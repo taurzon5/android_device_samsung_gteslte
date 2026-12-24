@@ -23,6 +23,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_m.mk)
 
 # Inherit common Lineage phone.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Android Go defaults for 1.5 GB, but without ro.config.low_ram (see go_nolowram.mk)
+$(call inherit-product, $(LOCAL_PATH)/go_nolowram.mk)
+
 
 # Set those variables here to overwrite the inherited values.
 PRODUCT_NAME := lineage_gteslte
