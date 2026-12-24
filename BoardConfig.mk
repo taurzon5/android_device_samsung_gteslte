@@ -56,7 +56,7 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 4831838208
 BOARD_FLASH_BLOCK_SIZE := 4096
 
 # Kernel
-TARGET_KERNEL_CONFIG := lineage-gteslte_defconfig
+TARGET_KERNEL_CONFIG := lineage-gteslte-a12_defconfig
 
 # Shim
 TARGET_LD_SHIM_LIBS += \
