@@ -101,7 +101,7 @@ PRODUCT_COPY_FILES += \
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
-# Vendor security patch level (vendor blobs from G550FYXXU1CRF1)
+# Vendor security patch level (most vendor blobs from T377WVLS3BTJ1, the oldest from G550FYXXU1CRF1)
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.lineage.build.vendor_security_patch=2018-04-01
 
@@ -146,4 +146,4 @@ PRODUCT_COPY_FILES += \
 endif
 
 # Call the proprietary setup
-$(call inherit-product, vendor/samsung/on5ltetmo/on5ltetmo-vendor.mk)
+$(call inherit-product, vendor/samsung/gteslte/gteslte-vendor.mk)
