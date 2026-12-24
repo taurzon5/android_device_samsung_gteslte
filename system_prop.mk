@@ -41,3 +41,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.telephony.get_imsi_from_sim=true \
     ro.ril.force_eri_from_xml=true
 
+
+# Camera: both sensors are mounted upright for the portrait panel. The stock HAL reports 90 and 270
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.vendor.camera.orientation.0=0 \
+    ro.vendor.camera.orientation.1=0
