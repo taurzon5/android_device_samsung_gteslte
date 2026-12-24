@@ -28,6 +28,8 @@ $(call inherit-product, $(LOCAL_PATH)/go_nolowram.mk)
 $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 
 # Set those variables here to overwrite the inherited values.
+# The panel is a 8" tablet (sw600dp); the phone product only provides telephony
+PRODUCT_CHARACTERISTICS := tablet
 PRODUCT_NAME := lineage_gteslte
 PRODUCT_DEVICE := gteslte
 PRODUCT_MODEL := SM-T377W
