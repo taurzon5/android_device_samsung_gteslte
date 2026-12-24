@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="gteslte" fetch="https://github.com/taurzon5/" />
+  <remote name="lineageos-org" fetch="https://github.com/LineageOS/" />
+
+  <project name="android_device_samsung_gteslte" path="device/samsung/gteslte" remote="gteslte" revision="lineage-19.1" />
+  <project name="android_device_samsung_universal3475-common" path="device/samsung/universal3475-common" remote="gteslte" revision="lineage-19.1" />
+  <project name="android_kernel_samsung_exynos3475" path="kernel/samsung/exynos3475" remote="gteslte" revision="lineage-19.1" clone-depth="1" />
+
+  <project name="android_vendor_samsung" path="vendor/samsung" remote="gteslte" revision="lineage-19.1" />
+  <project name="android_hardware_samsung_slsi_exynos" path="hardware/samsung_slsi/exynos" remote="gteslte" revision="lineage-19.1" />
+  <project name="android_hardware_samsung_slsi_exynos3475" path="hardware/samsung_slsi/exynos3475" remote="gteslte" revision="lineage-19.1" />
+  <project name="android_hardware_samsung_slsi_exynos5" path="hardware/samsung_slsi/exynos5" remote="lineageos-org" revision="lineage-17.1" />
+  <project name="android_hardware_samsung" path="hardware/samsung" remote="lineageos-org" revision="lineage-19.1" />
+  <project name="android_hardware_samsung_slsi_openmax" path="hardware/samsung_slsi/openmax" remote="lineageos-org" revision="lineage-19.1" />
+</manifest>
