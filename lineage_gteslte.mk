@@ -24,8 +24,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_m.mk)
 # Android Go defaults for 1.5 GB, but without ro.config.low_ram (see go_nolowram.mk)
 $(call inherit-product, $(LOCAL_PATH)/go_nolowram.mk)
 
-# Inherit common Lineage mini phone (18.1 has no common_mini_tablet with telephony).
-$(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
+# Inherit common Lineage mini tablet.
+$(call inherit-product, vendor/lineage/config/common_mini_tablet.mk)
 
 # Set those variables here to overwrite the inherited values.
 # The panel is a 8" tablet (sw600dp); the phone product only provides telephony
