@@ -48,7 +48,7 @@ PRODUCT_PACKAGES += \
 # Camera
 PRODUCT_PACKAGES += \
     camera.universal3475 \
-    Snap
+    Camera2
 
 # Graphics
 # Device uses high-density artwork where available
