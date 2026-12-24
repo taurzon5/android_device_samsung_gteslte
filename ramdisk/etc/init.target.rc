@@ -9,6 +9,13 @@ on boot
     write /dev/cpuset/top-app/cpus 0-3
     write /dev/cpuset/top-app/mems 0-3
 
+    # cpuset used by the CameraServiceCapacity task profile (task_profiles.json)
+    mkdir /dev/cpuset/camera-daemon 0750 cameraserver cameraserver
+    write /dev/cpuset/camera-daemon/cpus 0-3
+    write /dev/cpuset/camera-daemon/mems 0
+    chown cameraserver cameraserver /dev/cpuset/camera-daemon/tasks
+    chmod 0660 /dev/cpuset/camera-daemon/tasks
+
     # Assign TCP buffer thresholds to be ceiling value of technology maximums
     # Increased technology maximums should be reflected here.
     write /proc/sys/net/core/rmem_max  1048576
