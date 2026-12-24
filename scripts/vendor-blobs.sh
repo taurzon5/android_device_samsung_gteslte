@@ -7,6 +7,9 @@ STOCK=$(readlink -f "${1:?stock system directory}")
 HERE=$(readlink -f "$(dirname "$0")/.."); TOP=$(readlink -f "$HERE/../../.."); BASE=12a1fb3e1fb16099f1382b64227de2114daefa36  # lineage-17.1 of Exynos3475/android_vendor_samsung
 command -v patchelf >/dev/null || { echo "patchelf not found"; exit 1; }
 cd "$TOP/vendor/samsung" || exit 1
+# a shallow clone does not have it
+git cat-file -e "$BASE" 2>/dev/null ||
+  git fetch -q --depth=1 https://github.com/Exynos3475/android_vendor_samsung "$BASE" || exit 1
 bad=0
 while IFS=$'\t' read -r hash src dst; do
   case $hash in \#*|'') continue;; esac

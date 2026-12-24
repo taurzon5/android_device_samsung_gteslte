@@ -5,10 +5,10 @@
 1. Set up LineageOS 19.1 and download everything:
 
    ```bash
-   repo init -u https://github.com/LineageOS/android.git -b lineage-19.1 --git-lfs
+   repo init -u https://github.com/LineageOS/android.git -b lineage-19.1 --git-lfs --depth=1
    mkdir -p .repo/local_manifests
    curl -o .repo/local_manifests/gteslte.xml https://raw.githubusercontent.com/taurzon5/android_device_samsung_gteslte/lineage-19.1/local_manifest.xml
-   repo sync
+   repo sync -c --no-tags
    ```
 2. Put GCC `arm-eabi-4.8` in `prebuilts/gcc/linux-x86/arm/arm-eabi-4.8`. Also copy `clang-r383902b1` from
    an 18.1 tree to `prebuilts/clang/host/linux-x86/`.
