@@ -19,7 +19,7 @@ on boot
 
     # Tune virtual memory
     write /proc/sys/vm/swappiness 160
-    write /proc/sys/vm/vfs_cache_pressure 50
+    write /proc/sys/vm/vfs_cache_pressure 100
 
 on fs
     # Permissions for LCD
