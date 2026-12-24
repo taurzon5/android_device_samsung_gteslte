@@ -41,3 +41,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.telephony.get_imsi_from_sim=true \
     ro.ril.force_eri_from_xml=true
 
+
+# Low-memory killer: kill cached apps sooner on 1.4 GB of usable RAM (PSI based)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.lmk.use_psi=true \
+    ro.lmk.psi_partial_stall_ms=70 \
+    ro.lmk.psi_complete_stall_ms=700 \
+    ro.lmk.swap_free_low_percentage=10 \
+    ro.lmk.thrashing_limit=30
