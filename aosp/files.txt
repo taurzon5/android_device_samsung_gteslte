@@ -1,0 +1,26 @@
+# git blob hash of the LineageOS file that our copy is made from, or - for a new file<TAB>path in the tree
+9e2bb984776d72b6becf4a04be958c842a267860	frameworks/base/packages/SystemUI/src/com/android/systemui/qs/tileimpl/QSTileBaseView.java
+62d596b60a89fe23699c6ad56a6fc03ed7e75a4a	frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/row/NotificationBackgroundView.java
+258725cbd66c065f31c6c4775adca67eef30c0d1	hardware/broadcom/wlan/bcmdhd/wifi_hal/wifi_hal.cpp
+29c6ddd13b600f31855fddf74c2edd43c7164ba3	hardware/interfaces/gnss/1.0/default/AGnss.cpp
+14583274928b6af66fde633dbce6db2e29a94cf0	hardware/interfaces/gnss/1.0/default/AGnssRil.cpp
+7d1cacfcd8ec90ebc339f71a76febedf8814c012	hardware/interfaces/gnss/1.0/default/Gnss.cpp
+f2e2e45025025a48f61c17d60853b75892345332	hardware/interfaces/gnss/1.0/default/GnssBatching.cpp
+-	hardware/interfaces/gnss/1.0/default/GnssCallbackLock.h
+54c4aaa1881f1f34d48d16b724316ecc22f13a2e	hardware/interfaces/gnss/1.0/default/GnssGeofencing.cpp
+d81f829bcdb1ddae819d2db63effa09dd2d485a5	hardware/interfaces/gnss/1.0/default/GnssMeasurement.cpp
+6f509d07cbeaab21af6c05d66eedf8eff66c1522	hardware/interfaces/gnss/1.0/default/GnssNavigationMessage.cpp
+d17891d50509211d9473b64f2db66c84d7ebfcdb	hardware/interfaces/gnss/1.0/default/GnssNi.cpp
+d124ce12fea2a2df394f7e35d4e827ff4fa400cf	hardware/interfaces/gnss/1.0/default/GnssXtra.cpp
+37021716c338138c1b2b5d48bed1567e70f274bc	hardware/interfaces/graphics/composer/2.1/utils/hwc2on1adapter/HWC2On1Adapter.cpp
+da771dc7af5198e4c65e4ae1f88b395e8e0c511a	hardware/interfaces/graphics/composer/2.1/utils/hwc2on1adapter/include/hwc2on1adapter/HWC2On1Adapter.h
+6dc9ec7da3dfe22edb784e3b91a608543eb19cbb	packages/apps/Settings/res/values/strings.xml
+5db2123c6597c917be5f4a7d793e878455f2100c	packages/apps/Settings/res/xml/my_device_info.xml
+-	packages/apps/Settings/src/com/android/settings/deviceinfo/BatteryHealthPreferenceController.java
+-	packages/apps/Settings/src/com/android/settings/deviceinfo/BatteryLevelInfoPreferenceController.java
+2c5de57e01b7d84e92f787100f9489a3c427a662	packages/modules/NetworkStack/src/android/net/util/DataStallUtils.java
+7dc629ff6a40a127757aead957b2fe2390a0671c	packages/providers/MediaProvider/jni/FuseDaemon.cpp
+364a32791a0787a6ac6c28adbbb510dd350f9250	packages/providers/MediaProvider/jni/node-inl.h
+e17a9e88abe16885b10cef0535291b10c6cbfdad	packages/providers/MediaProvider/jni/node.cpp
+f698c8c81298ea328e97628195bc96727706350a	system/apex/apexer/apexer.py
+2db0889b9a51c21fb6364e3539600ee350ec710b	system/core/init/reboot.cpp

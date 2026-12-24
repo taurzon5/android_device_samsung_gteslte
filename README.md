@@ -1,3 +1,32 @@
+## Building
+
+[`aosp/`](aosp) has the Android files that we changed, and `vendor-blobs.txt` lists the Samsung files that the ROM needs.
+
+1. Set up LineageOS 18.1 and download everything:
+
+   ```bash
+   repo init -u https://github.com/LineageOS/android.git -b lineage-18.1 --git-lfs
+   mkdir -p .repo/local_manifests
+   curl -o .repo/local_manifests/gteslte.xml https://raw.githubusercontent.com/taurzon5/android_device_samsung_gteslte/lineage-18.1/local_manifest.xml
+   repo sync
+   ```
+2. Put GCC `arm-eabi-4.8` in `prebuilts/gcc/linux-x86/arm/arm-eabi-4.8`.
+3. Add the Samsung files from the system partition of the stock firmware T377WVLS3BTJ1. This needs `patchelf`:
+
+   ```bash
+   device/samsung/gteslte/scripts/vendor-blobs.sh /path/to/stock/system
+   ```
+4. Build. The first command also installs our changed Android files, and says what is still missing:
+
+   ```bash
+   source build/envsetup.sh
+   lunch lineage_gteslte-userdebug
+   m bootimage systemimage
+   ```
+
+If a later `repo sync` stops because of a changed file, LineageOS has updated that file. Run `git checkout .` in the project
+it names, and sync again.
+
 ## Android 11 port (this branch)
 
 **All of the work on the Android 11 port was done by Claude** (Anthropic's AI model, running in
