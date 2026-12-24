@@ -2,6 +2,9 @@
 <resources>
     <!-- Fewer tiles to measure and draw each time the shade opens. The tablet has no flash LED -->
     <string name="quick_settings_tiles_default" translatable="false">
-        wifi,cell,bt,dnd,airplane,rotation,battery
+        internet,bt,dnd,alarm,airplane,rotation,battery
     </string>
+
+    <!-- The privacy dot adds two permanent layers that the Exynos HWC composes on the GPU -->
+    <bool name="config_enablePrivacyDot">false</bool>
 </resources>
