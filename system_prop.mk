@@ -51,3 +51,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.camera.orientation.0=0 \
     ro.vendor.camera.orientation.1=0
+
+# Low-memory killer: kill cached apps sooner on 1.4 GB of usable RAM (PSI based)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.lmk.use_psi=true \
+    ro.lmk.psi_partial_stall_ms=70 \
+    ro.lmk.psi_complete_stall_ms=700 \
+    ro.lmk.swap_free_low_percentage=10 \
+    ro.lmk.thrashing_limit=30
